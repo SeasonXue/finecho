@@ -9082,7 +9082,17 @@
       "reason": "fetch-failed",
       "lastTriedAt": "2026-12-01T22:11:59.680Z",
       "message": "yt-dlp exited with code 1"
+    },
+    "H41ltS9C5_0": {
+      "reason": "fetch-failed",
+      "lastTriedAt": "2026-12-03T03:24:31.220Z",
+      "message": "yt-dlp exited with code 1"
+    },
+    "OAMCHF-82e8": {
+      "reason": "fetch-failed",
+      "lastTriedAt": "2026-12-03T03:24:31.584Z",
+      "message": "yt-dlp exited with code 1"
     }
   },
-  "lastRun": "2026-12-01T22:11:59.680Z"
+  "lastRun": "2026-12-03T03:24:31.584Z"
 }
