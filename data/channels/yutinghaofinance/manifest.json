@@ -9102,7 +9102,12 @@
       "reason": "fetch-failed",
       "lastTriedAt": "2026-12-07T14:38:24.263Z",
       "message": "yt-dlp exited with code 1"
+    },
+    "DQK3vMy1OMo": {
+      "reason": "fetch-failed",
+      "lastTriedAt": "2026-12-08T15:08:59.964Z",
+      "message": "yt-dlp exited with code 1"
     }
   },
-  "lastRun": "2026-12-07T14:44:57.904Z"
+  "lastRun": "2026-12-08T15:08:59.964Z"
 }
