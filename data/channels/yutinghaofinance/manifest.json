@@ -9107,7 +9107,12 @@
       "reason": "fetch-failed",
       "lastTriedAt": "2026-12-08T15:08:59.964Z",
       "message": "yt-dlp exited with code 1"
+    },
+    "d6vS6KW4sWc": {
+      "reason": "fetch-failed",
+      "lastTriedAt": "2026-12-09T17:36:10.817Z",
+      "message": "yt-dlp exited with code 1"
     }
   },
-  "lastRun": "2026-12-08T15:08:59.964Z"
+  "lastRun": "2026-12-09T17:36:10.817Z"
 }
