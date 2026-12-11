@@ -9105,7 +9105,7 @@
     },
     "DQK3vMy1OMo": {
       "reason": "fetch-failed",
-      "lastTriedAt": "2026-12-08T15:08:59.964Z",
+      "lastTriedAt": "2026-12-11T20:25:44.490Z",
       "message": "yt-dlp exited with code 1"
     },
     "d6vS6KW4sWc": {
@@ -9117,7 +9117,12 @@
       "reason": "fetch-failed",
       "lastTriedAt": "2026-12-10T19:11:51.673Z",
       "message": "yt-dlp exited with code 1"
+    },
+    "XAWo65j5tYk": {
+      "reason": "fetch-failed",
+      "lastTriedAt": "2026-12-11T20:25:44.076Z",
+      "message": "yt-dlp exited with code 1"
     }
   },
-  "lastRun": "2026-12-10T19:19:17.437Z"
+  "lastRun": "2026-12-11T20:25:44.490Z"
 }
